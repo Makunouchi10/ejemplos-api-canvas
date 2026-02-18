@@ -66,19 +66,19 @@ function draw() {
 
   // Triángulo relleno
     ctx.beginPath();
-    ctx.moveTo(25, 25);
-    ctx.lineTo(105, 25);
-    ctx.lineTo(25, 105);
+    ctx.moveTo(525, 25);
+    ctx.lineTo(605, 25);
+    ctx.lineTo(525, 105);
     ctx.fill();
 
     // Triángulo contorneado
     ctx.beginPath();
-    ctx.moveTo(125, 125);
-    ctx.lineTo(125, 45);
-    ctx.lineTo(45, 125);
+    ctx.moveTo(625, 125);
+    ctx.lineTo(625, 45);
+    ctx.lineTo(545, 125);
     ctx.closePath();
     ctx.stroke();
-    
+
 }
 
 function initUI() {
